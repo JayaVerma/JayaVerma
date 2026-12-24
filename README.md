@@ -35,6 +35,7 @@
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
   <img src="https://img.shields.io/badge/FAISS_RAG-0467DF?style=flat-square" alt="FAISS RAG">
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI">
 </p>
 
 **Machine learning and data**
@@ -46,12 +47,17 @@
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square" alt="Tableau">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI">
 </p>
 
 **Apps, APIs and cloud**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,nodejs,gcp,vercel&theme=dark" alt="FastAPI, Next.js, React, Tailwind CSS, Node.js, Google Cloud, Vercel">
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,nodejs,gcp,aws,docker,githubactions,vercel&theme=dark" alt="FastAPI, Next.js, React, Tailwind CSS, Node.js, Google Cloud, AWS, Docker, GitHub Actions, Vercel">
   <br>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run">
